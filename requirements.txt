@@ -1,0 +1,24 @@
+# 异步HTTP客户端
+aiohttp>=3.8.0
+aiofiles>=0.8.0
+
+# JSON和数据处理
+orjson>=3.8.0
+
+# 命令行参数解析（Python标准库，但列出以供参考）
+# argparse（内置）
+
+# 路径处理（Python标准库，但列出以供参考）
+# pathlib（内置）
+
+# 日志记录（Python标准库，但列出以供参考）
+# logging（内置）
+
+# 类型提示支持
+typing-extensions>=4.0.0
+
+# 开发和测试依赖（可选）
+pytest>=7.0.0
+pytest-asyncio>=0.20.0
+black>=22.0.0
+mypy>=0.991
